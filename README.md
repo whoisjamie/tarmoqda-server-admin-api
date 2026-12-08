@@ -1,4 +1,12 @@
-# Public API
+# Tarmoqda Admin API
+
+Administration API for Tarmoqda, built with TypeScript, Bun, Express, and MongoDB. Route handlers live in `routes/`, with shared service logic in `services/`.
+
+## Local development
+
+Run `bun install`, configure a development database and authentication settings, then run `bun run dev`. See `config.ts` and `middlewares.ts` for configuration. Use development credentials in a local environment file.
+
+## API reference
 
 Base URL: `https://api.tarmoqda.com`
 
